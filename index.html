@@ -20,7 +20,7 @@ section{padding:105px 0}.head{display:flex;justify-content:space-between;align-i
       border-radius: 12px;
       overflow: hidden; /* Keeps canvas corners rounded */
       background: #05050a;
-      border: 1px solid #a0aaa2;
+      border: 1px solid #a0aaa28e;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -166,7 +166,7 @@ section{padding:105px 0}.head{display:flex;justify-content:space-between;align-i
 
       <article class="website-card">
         <a class="website-preview" href="https://clearoptics.vercel.app/index" aria-label="optics website preview">
-          <div class="website-placeholder"><span>PROJECT / 004</span><strong>Clear<br>Optics</strong><small><img src="co.jpg" alt="Screenshot of clearoptics website"></small></div>
+          <div class="website-placeholder"><span>PROJECT / 004</span><strong>CLEAR<br>Optics</strong><small><img src="co.jpg" alt="Screenshot of clearoptics website"></small></div>
         
           <span class="website-open">↗</span>
         </a>
@@ -219,7 +219,7 @@ section{padding:105px 0}.head{display:flex;justify-content:space-between;align-i
 <footer><div class="wrap foot"><div class="footer-brand">NJINN<span>.CONSOLE</span></div><div>© <span id="year"></span> · Digital experiences, engineered.</div><a href="#home" style="color:var(--lime)">Back to top ↑</a></div></footer>
 <script>const menu=document.querySelector('.menu'),nav=document.querySelector('.nav ul');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE ×':'MENU ☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU ☰'}));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject=encodeURIComponent('Project enquiry — '+d.get('service'));const body=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nService: '+d.get('service')+'\n\n'+d.get('message'));location.href='mailto:njinn.keez@gmail.com?subject='+subject+'&body='+body});</script></body></html>
 
- <script>
+<script>
     const box = document.getElementById("box");
     const canvas = document.getElementById("rain");
     const ctx = canvas.getContext("2d");
